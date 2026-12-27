@@ -6,12 +6,12 @@ I go by **Manthropic**. I'm an AI engineer and product designer based in Milan. 
 
 ## What I've built
 
-| Product | What you can do |
+| Product | What it does |
 | :--- | :--- |
 | **[Hearly](https://hearflow.pages.dev/)** | Hold a key, speak and get clean text in the app you're using on Mac or iPhone. |
-| **[HeyItaly](https://heyitaly.it/)** | Find a local festival, street fair or market to visit in Italy this weekend. |
+| **[HeyItaly](https://heyitaly.it/)** | Find a local festival, street fair or market to visit in Italy this weekend. [Instagram ↗](https://www.instagram.com/heyitaly_/) |
 | **[Takomenu](https://takoitalia.com/)** | Scan a QR code at your table, browse the menu and order from your phone. |
-| **[Twip](https://twip-chi.vercel.app/)** | Discover places in Italy and meet people to explore them with. |
+| **Mindolith** | Private learning platform for internal team training. |
 
 ## Tools I use
 
