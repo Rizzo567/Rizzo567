@@ -1,10 +1,19 @@
-# Hi, I'm Manuel 👋
+![Manthropic · AI engineering and product design in Milan](intro.gif)
 
-I go by **Manthropic**. I'm an AI engineer and product designer based in Milan. I build tools for the moments when typing, searching or asking someone to take an order gets in the way.
+# Hi, I’m Manuel Rizzo.
 
-[Portfolio](https://aikeautomation.com/) · [Hearly](https://hearflow.pages.dev/) · [HeyItaly](https://heyitaly.it/) · [Takomenu](https://takoitalia.com/)
+I design and build apps in Milan. I built **[Hearly](https://github.com/Rizzo567/hearly)** so I could dictate a prompt without leaving my editor. Getting the words right was only half the problem. The recording indicator also had to stay out of the way.
 
-## What I've built
+[![Watch Hearly turn speech into a prompt on macOS](https://raw.githubusercontent.com/Rizzo567/hearly/main/preview.gif)](https://github.com/Rizzo567/hearly)
+
+[Watch the 30-second demo](https://github.com/Rizzo567/hearly/raw/main/demo.mp4) · [Explore the design decisions](https://github.com/Rizzo567/hearly) · [Portfolio](https://aikeautomation.com/)
+
+## Open source
+
+- **[NotchKit](https://github.com/Rizzo567/notch-kit)** · A SwiftUI panel that displays status without taking keyboard focus. Run the six-second demo on a Mac.
+- **[Manthropic Labs](https://github.com/Rizzo567/manthropic-labs)** · Explore text insertion and cursor motion in a browser, or compare speech recognition errors and latency in Python.
+
+## Projects
 
 | Product | What it does |
 | :--- | :--- |
