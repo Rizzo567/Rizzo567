@@ -4,9 +4,7 @@
 
 I design and build apps in Milan. I built **[Hearly](https://github.com/Rizzo567/hearly)** so I could dictate a prompt without leaving my editor. Getting the words right was only half the problem. The recording indicator also had to stay out of the way.
 
-[![Watch Hearly turn speech into a prompt on macOS](https://raw.githubusercontent.com/Rizzo567/hearly/main/preview.gif)](https://github.com/Rizzo567/hearly)
-
-[Watch the 30-second demo](https://github.com/Rizzo567/hearly/raw/main/demo.mp4) · [Explore the design decisions](https://github.com/Rizzo567/hearly) · [Portfolio](https://aikeautomation.com/)
+[Explore the design decisions](https://github.com/Rizzo567/hearly) · [Portfolio](https://aikeautomation.com/)
 
 ## Open source
 
@@ -15,12 +13,14 @@ I design and build apps in Milan. I built **[Hearly](https://github.com/Rizzo567
 
 ## Projects
 
-| Product | What it does |
-| :--- | :--- |
-| **[Hearly](https://hearflow.pages.dev/)** | Hold a key, speak and get clean text in the app you're using on Mac or iPhone. [@gethearly](https://www.instagram.com/gethearly/) |
-| **[HeyItaly](https://heyitaly.it/)** | Find a local festival, street fair or market to visit in Italy this weekend. [@heyitaly.app](https://www.instagram.com/heyitaly.app/) |
-| **[Takomenu](https://takoitalia.com/)** | Scan a QR code at your table, browse the menu and order from your phone. [@takomenu](https://www.instagram.com/takomenu/) |
-| **Mindolith** | Private learning platform for internal team training. |
+Watch product demos on each project’s Instagram profile.
+
+| Product | What it does | Videos on Instagram |
+| :--- | :--- | :--- |
+| **[Hearly](https://hearflow.pages.dev/)** | Hold a key, speak and get clean text in the app you're using on Mac or iPhone. | [@gethearly](https://www.instagram.com/gethearly/) |
+| **[HeyItaly](https://heyitaly.it/)** | Find a local festival, street fair or market to visit in Italy this weekend. | [@heyitaly.app](https://www.instagram.com/heyitaly.app/) |
+| **[Takomenu](https://takoitalia.com/)** | Scan a QR code at your table, browse the menu and order from your phone. | [@takomenu](https://www.instagram.com/takomenu/) |
+| **Mindolith** | Private learning platform for internal team training. | Private |
 
 ## Tools I use
 
