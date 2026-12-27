@@ -13,14 +13,6 @@ I go by **Manthropic**. I'm an AI engineer and product designer based in Milan. 
 | **[Takomenu](https://takoitalia.com/)** | Scan a QR code at your table, browse the menu and order from your phone. |
 | **[Twip](https://twip-chi.vercel.app/)** | Discover places in Italy and meet people to explore them with. |
 
-## A closer look at the code
-
-**[Preventivi Sam](https://github.com/Rizzo567/preventivi-sam)** started with a language gap. A contractor can describe a job in Arabic, including materials and prices, and get a quote in Italian ready to share with a customer. The whole interface fits in one HTML file.
-
-**[Tako](https://github.com/Rizzo567/tako)** connects two views of a restaurant. Guests see a menu on their phones. Staff see incoming orders in a browser dashboard. Both use the same PostgreSQL database through Supabase.
-
-**[George](https://github.com/Rizzo567/george-project)** takes a barbershop visit from choosing an appointment online to receiving a confirmation by email.
-
 ## Tools I use
 
 Swift and SwiftUI for Apple apps · TypeScript and JavaScript for the web · PostgreSQL and Supabase for data
