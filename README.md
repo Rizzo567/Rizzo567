@@ -8,9 +8,9 @@ I go by **Manthropic**. I'm an AI engineer and product designer based in Milan. 
 
 | Product | What it does |
 | :--- | :--- |
-| **[Hearly](https://hearflow.pages.dev/)** | Hold a key, speak and get clean text in the app you're using on Mac or iPhone. |
+| **[Hearly](https://hearflow.pages.dev/)** | Hold a key, speak and get clean text in the app you're using on Mac or iPhone. [@gethearly](https://www.instagram.com/gethearly/) |
 | **[HeyItaly](https://heyitaly.it/)** | Find a local festival, street fair or market to visit in Italy this weekend. [@heyitaly.app](https://www.instagram.com/heyitaly.app/) |
-| **[Takomenu](https://takoitalia.com/)** | Scan a QR code at your table, browse the menu and order from your phone. |
+| **[Takomenu](https://takoitalia.com/)** | Scan a QR code at your table, browse the menu and order from your phone. [@takomenu](https://www.instagram.com/takomenu/) |
 | **Mindolith** | Private learning platform for internal team training. |
 
 ## Tools I use
