@@ -1,10 +1,12 @@
-![Manthropic · AI engineering and product design in Milan](intro.gif)
+![Manthropic · The HeyItaly logo bounces between Tako and Boo, the Hearly ghost](intro.gif?v=2)
 
 # Hi, I’m Manuel Rizzo.
 
 I design and build apps in Milan. I built **[Hearly](https://github.com/Rizzo567/hearly)** so I could dictate a prompt without leaving my editor. Getting the words right was only half the problem. The recording indicator also had to stay out of the way.
 
 [Explore the design decisions](https://github.com/Rizzo567/hearly) · [Portfolio](https://aikeautomation.com/)
+
+**Hearly on Instagram** · [December 13 reel](https://www.instagram.com/gethearly/reel/Dg49VCvRP1w/) · [December 2 reel](https://www.instagram.com/gethearly/reel/Dgc8Y0DILQc/)
 
 ## Open source
 
