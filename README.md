@@ -1,4 +1,4 @@
-![Manthropic · The HeyItaly logo bounces between Tako and Boo, the Hearly ghost](intro.gif?v=2)
+![Manthropic · The HeyItaly logo bounces between Tako and Boo, the Hearly ghost](intro.gif?v=3)
 
 # Hi, I’m Manuel Rizzo.
 
